@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Edson Garcia · Personal Trainer em Gaspar/SC</title>
+  <meta name="description" content="Edson Garcia, personal trainer em Gaspar/SC. Treino personalizado, consultoria online, avaliação física e postural com acompanhamento de perto.">
+  <meta name="theme-color" content="#0A0A0A">
+  <meta property="og:title" content="Edson Garcia · Personal Trainer">
+  <meta property="og:description" content="Energia que move você pra frente. Treino presencial e consultoria online.">
+  <meta property="og:image" content="img/edson-retrato.webp">
+  <link rel="icon" href="img/favicon.png">
+  <link rel="apple-touch-icon" href="img/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="img/logo-simbolo-verde.webp">
+  <link rel="preload" as="image" href="img/logo-simbolo-branco.webp">
+  <link rel="preload" as="image" href="img/logo-texto.webp">
+  <link rel="preload" as="image" href="img/edson-hero.webp">
+  <link rel="stylesheet" href="css/style.css">
+  <script>
+    document.documentElement.classList.add(sessionStorage.getItem('eg-intro') ? 'no-intro' : 'intro');
+  </script>
+</head>
+<body>
+
+  <!-- ===== Loader com a logo ===== -->
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader__inner">
+      <div class="loader__logo">
+        <div class="loader__symbol">
+          <img class="loader__green" src="img/logo-simbolo-verde.webp" alt="">
+          <img class="loader__white" src="img/logo-simbolo-branco.webp" alt="">
+          <span class="loader__speed"><i></i><i></i><i></i></span>
+        </div>
+        <img class="loader__text" src="img/logo-texto.webp" alt="">
+      </div>
+      <div class="loader__bar"><span></span></div>
+    </div>
+  </div>
+
+  <!-- ===== Header ===== -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#inicio" class="header__logo" aria-label="Edson Garcia Personal Trainer — início">
+        <img src="img/logo-horizontal-negativa.webp" alt="Edson Garcia Personal Trainer" width="180" height="49">
+      </a>
+      <nav class="nav" id="nav" aria-label="Menu principal">
+        <a href="#jornada">Método</a>
+        <a href="#beneficios">Benefícios</a>
+        <a href="#planos">Planos</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#contato" class="btn btn--primary btn--sm nav__cta">Começar agora</a>
+      </nav>
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===== HERO ===== -->
+    <section class="hero" id="inicio">
+      <div class="hero__bg" aria-hidden="true">
+        <img src="img/academia-fundo.webp" alt="" data-parallax="0.35">
+        <span class="hero__floor"></span>
+      </div>
+
+      <!-- anilhas girando -->
+      <div class="plates" aria-hidden="true">
+        <span class="plate plate--1" data-parallax="-0.25"><svg viewBox="0 0 200 200"><use href="#plate"/></svg></span>
+        <span class="plate plate--2" data-parallax="0.18"><svg viewBox="0 0 200 200"><use href="#plate"/></svg></span>
+        <span class="plate plate--3" data-parallax="-0.45"><svg viewBox="0 0 200 200"><use href="#plate"/></svg></span>
+      </div>
+
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <h1 class="hero__title" data-split>
+            Energia que<br>move você<br><span class="hl hl--shine">pra frente.</span>
+          </h1>
+          <p class="hero__sub" data-hero="sub">
+            Treino personalizado, avaliação física e postural e acompanhamento de perto — no presencial ou na consultoria online. Do primeiro treino ao resultado que aparece.
+          </p>
+          <div class="hero__ctas" data-hero="ctas">
+            <a href="#planos" class="btn btn--primary btn--lg">
+              Ver planos
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <a href="https://wa.me/554796865411?text=Ol%C3%A1%20Edson!%20Vim%20pelo%20site%20e%20quero%20come%C3%A7ar%20a%20treinar." class="link-play" target="_blank" rel="noopener">
+              <span class="link-play__icon"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg></span>
+              Falar com o Edson
+            </a>
+          </div>
+          <dl class="hero__stats" data-hero="trust">
+            <div><dt>1:1</dt><dd>Acompanhamento individual</dd></div>
+            <div><dt>24h</dt><dd>Suporte no WhatsApp</dd></div>
+            <div><dt>100%</dt><dd>Treino sob medida</dd></div>
+          </dl>
+        </div>
+
+        <div class="hero__media" data-hero="photo">
+          <div class="hero__neon" aria-hidden="true" data-parallax="0.12">
+            <img src="img/logo-simbolo-verde.webp" alt="">
+            <img src="img/logo-simbolo-branco.webp" alt="">
+          </div>
+          <img class="hero__photo" src="img/edson-hero.webp" alt="Edson Garcia, personal trainer, segurando um halter de 10 kg com a camiseta da marca" width="1128" height="1243" fetchpriority="high">
+
+          <div class="float-card float-card--a">
+            <span class="float-card__label">Avaliação física</span>
+            <strong>Bioimpedância + postural</strong>
+            <span class="float-card__row"><b>R$ 107,90</b><a href="https://wa.me/554796865411?text=Ol%C3%A1%20Edson!%20Vim%20pelo%20site%20e%20quero%20agendar%20uma%20Avalia%C3%A7%C3%A3o%20F%C3%ADsica." class="chip-btn" target="_blank" rel="noopener">Agendar</a></span>
+          </div>
+          <div class="float-card float-card--b">
+            <span class="float-card__label">Consultoria anual</span>
+            <strong>R$ 91,25<small>/mês</small></strong>
+            <span class="float-card__live"><i></i>Suporte 24h</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Faixa de confiança ===== -->
+    <section class="trust" aria-label="Formas de pagamento e atendimento">
+      <div class="container trust__inner">
+        <span class="trust__item"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6l-8-3Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="m9 12 2 2 4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>PAGAMENTO SEGURO</span>
+        <span class="trust__sep"></span>
+        <span class="trust__item trust__brand">VISA</span>
+        <span class="trust__item trust__brand">MASTERCARD</span>
+        <span class="trust__item trust__brand">ELO</span>
+        <span class="trust__item trust__brand">AMEX</span>
+        <span class="trust__sep"></span>
+        <span class="trust__item"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="12" cy="9.5" r="2.5" stroke="currentColor" stroke-width="2"/></svg>GASPAR / SC</span>
+      </div>
+    </section>
+
+    <!-- ===== Texto gigante que corre com o scroll ===== -->
+    <div class="bigtype" aria-hidden="true">
+      <p class="bigtype__row" data-scrollx="-1">Energia <span>·</span> Força <span>·</span> Evolução <span>·</span> Energia <span>·</span> Força <span>·</span> Evolução</p>
+      <p class="bigtype__row bigtype__row--outline" data-scrollx="1">Pra frente <span>·</span> Sem desculpas <span>·</span> Pra frente <span>·</span> Sem desculpas</p>
+    </div>
+
+    <!-- ===== Jornada (método) ===== -->
+    <section class="section journey" id="jornada">
+      <div class="container">
+        <header class="section__head section__head--center">
+          <span class="eyebrow" data-reveal>Método Edson Garcia</span>
+          <h2 class="section__title" data-split>Sua jornada, <span class="hl">etapa por etapa.</span></h2>
+          <p class="section__lead" data-reveal>Nada de planilha genérica. Cada fase tem um objetivo claro e você sabe exatamente onde está.</p>
+        </header>
+        <ol class="journey__grid">
+          <li class="stage" data-reveal>
+            <figure class="stage__thumb">
+              <img src="img/edson-retrato.webp" alt="" loading="lazy" style="object-position: 50% 20%">
+              <figcaption><span>Etapa 01</span><strong>Avaliação</strong></figcaption>
+            </figure>
+            <p class="stage__tag">Bioimpedância · postura</p>
+            <p class="stage__text">Entender como está o seu corpo hoje: gordura, massa muscular e postura.</p>
+          </li>
+          <li class="stage" data-reveal>
+            <figure class="stage__thumb">
+              <img src="img/halteres.webp" alt="" loading="lazy" style="object-position: 60% 60%">
+              <figcaption><span>Etapa 02</span><strong>Plano sob medida</strong></figcaption>
+            </figure>
+            <p class="stage__tag">Objetivo · rotina · nível</p>
+            <p class="stage__text">Treino montado para o seu objetivo e a sua realidade, não para a média.</p>
+          </li>
+          <li class="stage" data-reveal>
+            <figure class="stage__thumb">
+              <img src="img/edson-aluna.webp" alt="" loading="lazy" style="object-position: 50% 40%">
+              <figcaption><span>Etapa 03</span><strong>Execução</strong></figcaption>
+            </figure>
+            <p class="stage__tag">Técnica · segurança</p>
+            <p class="stage__text">Correção de execução em tempo real, ou por vídeo na consultoria online.</p>
+          </li>
+          <li class="stage" data-reveal>
+            <figure class="stage__thumb">
+              <img src="img/treino-supino.webp" alt="" loading="lazy" style="object-position: 55% 40%">
+              <figcaption><span>Etapa 04</span><strong>Evolução</strong></figcaption>
+            </figure>
+            <p class="stage__tag">Ajustes · cobrança</p>
+            <p class="stage__text">Ajustes constantes e alguém do seu lado cobrando o seu resultado.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===== Benefícios ===== -->
+    <section class="section benefits" id="beneficios">
+      <div class="benefits__photo" aria-hidden="true">
+        <img src="img/treino-supino.webp" alt="" loading="lazy" data-parallax="0.18">
+      </div>
+      <div class="container benefits__grid">
+        <div class="benefits__intro">
+          <span class="eyebrow" data-reveal>O que você recebe</span>
+          <h2 class="section__title" data-split>Tudo o que precisa para <span class="hl">evoluir de verdade.</span></h2>
+        </div>
+        <ul class="benefits__list">
+          <li class="benefit" data-reveal>
+            <span class="benefit__icon"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 12h2m14 0h2M6 8v8M18 8v8M8.5 6v12M15.5 6v12M8.5 12h7" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span>
+            <p><strong>Treino montado pro seu objetivo</strong>Hipertrofia, emagrecimento, condicionamento ou reabilitação: o plano parte de você.</p>
+          </li>
+          <li class="benefit benefit--offset" data-reveal>
+            <span class="benefit__icon"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="5" r="2.2" stroke="currentColor" stroke-width="2"/><path d="M12 8v6m0 0-3 6m3-6 3 6M7 10.5h10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            <p><strong>Avaliação física e postural</strong>Bioimpedância e análise da postura para medir o ponto de partida e a evolução.</p>
+          </li>
+          <li class="benefit" data-reveal>
+            <span class="benefit__icon"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 7a3 3 0 0 1 3-3h10a3 3 0 0 1 3 3v6a3 3 0 0 1-3 3h-6l-4 4v-4a3 3 0 0 1-3-3V7Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M8.5 10h7" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span>
+            <p><strong>Suporte direto no WhatsApp</strong>Dúvida sobre exercício, carga ou postura? Você fala direto com o Edson.</p>
+          </li>
+          <li class="benefit benefit--offset" data-reveal>
+            <span class="benefit__icon"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 20V10m6 10V4m6 16v-7m4 7H2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span>
+            <p><strong>Ajustes constantes</strong>O treino acompanha a sua evolução: carga, volume e exercícios mudam quando precisam mudar.</p>
+          </li>
+          <li class="benefit" data-reveal>
+            <span class="benefit__icon"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span>
+            <p><strong>Movimento sem dor</strong>Base em reabilitação postural e pilates solo para treinar forte e com segurança.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== Planos ===== -->
+    <section class="section plans" id="planos">
+      <div class="container">
+        <header class="section__head section__head--center">
+          <span class="eyebrow" data-reveal>Planos</span>
+          <h2 class="section__title" data-split>Escolha como você <span class="hl">quer evoluir.</span></h2>
+          <p class="section__lead" data-reveal>Consultoria online para qualquer lugar do Brasil ou treino presencial em Gaspar/SC.</p>
+        </header>
+
+        <!-- Destaque -->
+        <article class="featured" data-reveal>
+          <div class="featured__media">
+            <img src="img/edson-aluna.webp" alt="Edson Garcia acompanhando o treino de uma aluna" loading="lazy">
+            <span class="featured__vertical">Consultoria Online · Anual</span>
+            <span class="featured__time"><small>Duração</small>12 meses</span>
+            <div class="featured__bid">
+              <span><small>Investimento</small><b>R$ 1.095<em>,00</em></b></span>
+              <a href="https://wa.me/554796865411?text=Ol%C3%A1%20Edson!%20Vim%20pelo%20site%20e%20quero%20contratar%3A%20Consultoria%20Online%20Anual." target="_blank" rel="noopener" class="btn btn--primary btn--sm">Contratar</a>
+            </div>
+          </div>
+          <div class="featured__body">
+            <div class="featured__pills"><span class="is-on">Mais vantajoso</span><span>Online</span><span>Suporte 24h</span></div>
+            <p class="featured__meta">Equivale a R$ 91,25 por mês</p>
+            <h3 class="featured__title">Consultoria Online Anual</h3>
+            <p class="featured__desc">Um ano inteiro de acompanhamento com avaliação física e postural por fotos e vídeos e suporte no WhatsApp 24 horas. O menor valor por mês entre todos os planos.</p>
+            <ul class="featured__list">
+              <li>Avaliação física e postural por foto e vídeo</li>
+              <li>Treino personalizado e atualizado</li>
+              <li>Suporte via WhatsApp 24 horas</li>
+            </ul>
+            <div class="featured__owner">
+              <img src="img/favicon.png" alt="" width="44" height="44">
+              <span><small>Personal</small><b>Edson Garcia</b></span>
+              <a class="btn btn--outline btn--sm" href="https://wa.me/554796865411?text=Ol%C3%A1%20Edson!%20Tenho%20interesse%20na%20Consultoria%20Online%20Anual." target="_blank" rel="noopener">Tirar dúvidas</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Filtros -->
+        <div class="filters" role="group" aria-label="Filtrar planos" data-reveal>
+          <button class="filter is-active" data-filter="all" aria-pressed="true">Todos</button>
+          <button class="filter" data-filter="online" aria-pressed="false">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2" stroke="currentColor" stroke-width="2"/><path d="M8 20h8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            Consultoria online
+          </button>
+          <button class="filter" data-filter="presencial" aria-pressed="false">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 12h2m14 0h2M6 8v8M18 8v8M8.5 6v12M15.5 6v12M8.5 12h7" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            Presencial
+          </button>
+        </div>
+
+        <!-- Grid de planos -->
+        <div class="plan-grid" id="planGrid">
+          <article class="pcard" data-type="online">
+            <div class="pcard__visual pcard__visual--img">
+              <img src="img/plano-mensal.webp" alt="Mulher segurando a barra durante treino de força" loading="lazy">
+              <span class="pcard__big">30</span>
+              <span class="pcard__unit">dias</span>
+              <span class="pcard__vertical">Consultoria Mensal</span>
+              <span class="pcard__time"><small>Duração</small>1 mês</span>
+            </div>
+            <div class="pcard__body">
+              <h3>Consultoria Online · Mensal</h3>
+              <p>Treino personalizado com acompanhamento mês a mês.</p>
+            </div>
+            <div class="pcard__foot">
+              <span><small>Investimento</small><b>R$ 223<em>,00</em></b></span>
+              <a class="btn btn--primary btn--sm" href="https://wa.me/554796865411?text=Ol%C3%A1%20Edson!%20Vim%20pelo%20site%20e%20quero%20contratar%3A%20Consultoria%20Online%20-%20Mensal." target="_blank" rel="noopener">Contratar</a>
+            </div>
+          </article>
+
+          <article class="pcard" data-type="online">
+            <div class="pcard__visual pcard__visual--img">
+              <img src="img/plano-trimestral.webp" alt="Homem treinando em frente ao espelho da academia" loading="lazy">
+              <span class="pcard__big">90</span>
+              <span class="pcard__unit">dias</span>
+              <span class="pcard__vertical">Consultoria Trimestral</span>
+              <span class="pcard__time"><small>Por mês</small>R$ 200,63</span>
+            </div>
+            <div class="pcard__body">
+              <h3>Consultoria Online · Trimestral</h3>
+              <p>Avaliação física e postural inclusa e acompanhamento diário de treino e postura.</p>
+            </div>
+            <div class="pcard__foot">
+              <span><small>Investimento</small><b>R$ 601<em>,90</em></b></span>
+              <a class="btn btn--primary btn--sm" href="https://wa.me/554796865411?text=Ol%C3%A1%20Edson!%20Vim%20pelo%20site%20e%20quero%20contratar%3A%20Consultoria%20Online%20-%20Trimestral." target="_blank" rel="noopener">Contratar</a>
+            </div>
+          </article>
+
+          <article class="pcard" data-type="online">
+            <div class="pcard__visual pcard__visual--img">
+              <img src="img/plano-semestral.webp" alt="Mulher treinando no leg press" loading="lazy">
+              <span class="pcard__big">180</span>
+              <span class="pcard__unit">dias</span>
+              <span class="pcard__vertical">Consultoria Semestral</span>
+              <span class="pcard__time"><small>Por mês</small>R$ 152,83</span>
+            </div>
+            <div class="pcard__body">
+              <h3>Consultoria Online · Semestral</h3>
+              <p>Contato 24 horas e avaliação física e postural por fotos e vídeos.</p>
+            </div>
+            <div class="pcard__foot">
+              <span><small>Investimento</small><b>R$ 917<em>,00</em></b></span>
+              <a class="btn btn--primary btn--sm" href="https://wa.me/554796865411?text=Ol%C3%A1%20Edson!%20Vim%20pelo%20site%20e%20quero%20contratar%3A%20Consultoria%20Online%20-%20Semestral." target="_blank" rel="noopener">Contratar</a>
+            </div>
+          </article>
+
+          <article class="pcard" data-type="presencial">
+            <div class="pcard__visual pcard__visual--photo">
+              <img src="img/edson-retrato.webp" alt="" loading="lazy">
+              <span class="pcard__vertical">Personal Trainer</span>
+              <span class="pcard__time"><small>Formato</small>Aula avulsa</span>
+            </div>
+            <div class="pcard__body">
+              <h3>Personal Trainer · Presencial</h3>
+              <p>Aula avulsa mediante agendamento. Pacotes e planos mensais pelo WhatsApp.</p>
+            </div>
+            <div class="pcard__foot">
+              <span><small>Por aula</small><b>R$ 150<em>,00</em></b></span>
+              <a class="btn btn--primary btn--sm" href="https://wa.me/554796865411?text=Ol%C3%A1%20Edson!%20Vim%20pelo%20site%20e%20quero%20contratar%3A%20Personal%20Trainer%20-%20Presencial." target="_blank" rel="noopener">Agendar</a>
+            </div>
+          </article>
+
+          <article class="pcard" data-type="presencial">
+            <div class="pcard__visual pcard__visual--photo">
+              <img src="img/halteres.webp" alt="" loading="lazy">
+              <span class="pcard__vertical">Avaliação Física</span>
+              <span class="pcard__time"><small>Formato</small>Sessão única</span>
+            </div>
+            <div class="pcard__body">
+              <h3>Avaliação Física</h3>
+              <p>Bioimpedância e avaliação postural: gordura, massa muscular e postura.</p>
+            </div>
+            <div class="pcard__foot">
+              <span><small>Investimento</small><b>R$ 107<em>,90</em></b></span>
+              <a class="btn btn--primary btn--sm" href="https://wa.me/554796865411?text=Ol%C3%A1%20Edson!%20Vim%20pelo%20site%20e%20quero%20contratar%3A%20Avalia%C3%A7%C3%A3o%20F%C3%ADsica." target="_blank" rel="noopener">Agendar</a>
+            </div>
+          </article>
+
+          <article class="pcard pcard--cta" data-type="presencial online">
+            <div class="pcard__cta">
+              <img src="img/logo-simbolo-verde.webp" alt="" class="pcard__cta-g">
+              <h3>Pacotes presenciais</h3>
+              <p>Quer treinar várias vezes por semana? Fale com o Edson e monte um pacote com valor especial.</p>
+              <a class="btn btn--outline btn--sm" href="https://wa.me/554796865411?text=Ol%C3%A1%20Edson!%20Quero%20saber%20dos%20pacotes%20de%20Personal%20Trainer." target="_blank" rel="noopener">
+                <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg>
+                Ver pacotes
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Sobre ===== -->
+    <section class="about" id="sobre">
+      <div class="container about__grid">
+        <div class="about__media" data-reveal>
+          <span class="about__glow" aria-hidden="true" data-parallax="0.2"></span>
+          <img src="img/edson-hero.webp" alt="Retrato de Edson Garcia" loading="lazy" width="1128" height="1243">
+        </div>
+        <div class="about__content">
+          <span class="eyebrow" data-reveal>Quem é o Edson</span>
+          <h2 class="about__name" data-split>Edson Garcia</h2>
+          <span class="about__rule" data-reveal></span>
+          <blockquote class="about__quote" data-reveal>
+            “Meu trabalho é olhar para o seu corpo como ele está hoje — força, postura, limitações e objetivos — e montar um caminho que faça sentido pra você. Movimento, força e evolução constante.”
+          </blockquote>
+          <ul class="about__tags" data-reveal>
+            <li>Musculação</li><li>Condicionamento físico</li><li>Reabilitação postural</li><li>Pilates solo</li><li>Treino desportivo</li><li>Atendimento domiciliar</li>
+          </ul>
+          <div class="about__social" data-reveal>
+            <a href="https://www.instagram.com/edsongr3/" target="_blank" rel="noopener" aria-label="Instagram @edsongr3"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor"/></svg></a>
+            <a href="https://wa.me/554796865411" target="_blank" rel="noopener" aria-label="WhatsApp"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg></a>
+            <a href="https://maps.google.com/?q=Gaspar%2C%20SC" target="_blank" rel="noopener" aria-label="Localização em Gaspar/SC"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="12" cy="9.5" r="2.5" stroke="currentColor" stroke-width="2"/></svg></a>
+            <span>@edsongr3</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Contato / CTA ===== -->
+    <section class="section start" id="contato">
+      <div class="container start__grid">
+        <div class="start__stack" aria-hidden="true">
+          <figure class="stack-card stack-card--1"><img src="img/edson-aluna.webp" alt="" loading="lazy"><figcaption><b>Execução</b>Correção em tempo real</figcaption></figure>
+          <figure class="stack-card stack-card--2"><img src="img/halteres.webp" alt="" loading="lazy"><figcaption><b>Plano sob medida</b>Treino para o seu objetivo</figcaption></figure>
+          <figure class="stack-card stack-card--3"><img src="img/treino-supino.webp" alt="" loading="lazy"><figcaption><b>Evolução</b>Ajustes constantes</figcaption></figure>
+        </div>
+        <div class="start__content">
+          <span class="eyebrow" data-reveal>Comece hoje</span>
+          <h2 class="section__title" data-split>Pronto pra dar o <span class="hl">primeiro passo?</span></h2>
+          <p class="section__lead" data-reveal>Me conta seu nome e seu objetivo — a mensagem já abre pronta no meu WhatsApp.</p>
+          <form class="start__form" id="startForm" data-reveal>
+            <label class="sr-only" for="fNome">Seu nome</label>
+            <input id="fNome" name="nome" type="text" placeholder="Seu nome" autocomplete="given-name" required>
+            <label class="sr-only" for="fObj">Seu objetivo</label>
+            <select id="fObj" name="objetivo" required>
+              <option value="" disabled selected>Seu objetivo</option>
+              <option>Ganhar massa muscular</option>
+              <option>Emagrecer</option>
+              <option>Melhorar o condicionamento</option>
+              <option>Corrigir a postura / treinar sem dor</option>
+              <option>Fazer uma avaliação física</option>
+            </select>
+            <button class="btn btn--primary" type="submit">
+              <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg>
+              Enviar no WhatsApp
+            </button>
+          </form>
+          <p class="start__alt" data-reveal>Prefere ligar? <a href="https://wa.me/554796865411" target="_blank" rel="noopener">(47) 9686-5411</a></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <img src="img/logo-horizontal-negativa.webp" alt="Edson Garcia Personal Trainer" width="180" height="49" loading="lazy">
+        <p>Treino personalizado, avaliação física e consultoria online. Energia que move você pra frente.</p>
+        <div class="footer__social">
+          <a href="https://www.instagram.com/edsongr3/" target="_blank" rel="noopener" aria-label="Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor"/></svg></a>
+          <a href="https://wa.me/554796865411" target="_blank" rel="noopener" aria-label="WhatsApp"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg></a>
+        </div>
+      </div>
+      <nav class="footer__col" aria-label="Navegação">
+        <h4>Navegação</h4>
+        <a href="#jornada">Método</a><a href="#beneficios">Benefícios</a><a href="#planos">Planos</a><a href="#sobre">Sobre</a>
+      </nav>
+      <nav class="footer__col" aria-label="Planos">
+        <h4>Planos</h4>
+        <a href="#planos">Consultoria online</a><a href="#planos">Personal presencial</a><a href="#planos">Avaliação física</a>
+      </nav>
+      <div class="footer__col">
+        <h4>Contato</h4>
+        <a href="https://wa.me/554796865411" target="_blank" rel="noopener">(47) 9686-5411</a>
+        <a href="https://www.instagram.com/edsongr3/" target="_blank" rel="noopener">@edsongr3</a>
+        <a href="https://maps.google.com/?q=Gaspar%2C%20SC" target="_blank" rel="noopener">Gaspar, SC</a>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <span>© 2026 Edson Garcia · Personal Trainer</span>
+      <a href="#inicio" class="footer__top">Voltar ao topo <span aria-hidden="true">↑</span></a>
+    </div>
+  </footer>
+
+  <a class="wa-float" href="https://wa.me/554796865411?text=Ol%C3%A1%20Edson!%20Vim%20pelo%20site." target="_blank" rel="noopener" aria-label="Conversar no WhatsApp">
+    <svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg>
+  </a>
+
+  <!-- Ícones -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="plate" viewBox="0 0 200 200">
+      <circle cx="100" cy="100" r="98" fill="#141414" stroke="#2b2b2b" stroke-width="2"/>
+      <circle cx="100" cy="100" r="86" fill="none" stroke="#0c0c0c" stroke-width="6"/>
+      <circle cx="100" cy="100" r="76" fill="none" stroke="#66CC00" stroke-width="1.5" stroke-dasharray="60 18" opacity=".8"/>
+      <path id="plateText" d="M100 100 m-62 0 a62 62 0 1 1 124 0 a62 62 0 1 1 -124 0" fill="none"/>
+      <text font-family="Montserrat, sans-serif" font-size="13" font-weight="800" letter-spacing="4" fill="#7a7a7a"><textPath href="#plateText">EDSON GARCIA · 20 KG · PERSONAL TRAINER ·</textPath></text>
+      <ellipse cx="100" cy="48" rx="14" ry="8" fill="#0a0a0a"/>
+      <ellipse cx="100" cy="152" rx="14" ry="8" fill="#0a0a0a"/>
+      <circle cx="100" cy="100" r="30" fill="#1e1e1e" stroke="#333" stroke-width="2"/>
+      <circle cx="100" cy="100" r="13" fill="#060606" stroke="#66CC00" stroke-width="2"/>
+    </symbol>
+    <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35M12.05 21.5h-.01a9.4 9.4 0 0 1-4.8-1.31l-.34-.2-3.57.93.95-3.48-.22-.36a9.4 9.4 0 0 1-1.44-5.02c0-5.2 4.23-9.43 9.44-9.43 2.52 0 4.89.98 6.67 2.77a9.37 9.37 0 0 1 2.76 6.67c0 5.2-4.24 9.43-9.44 9.43m8.03-17.46A11.27 11.27 0 0 0 12.05.72C5.8.72.7 5.8.7 12.07c0 2 .52 3.95 1.52 5.67L.6 23.65l6.05-1.59a11.3 11.3 0 0 0 5.4 1.38h.01c6.26 0 11.35-5.09 11.36-11.35 0-3.03-1.18-5.89-3.33-8.03"/></symbol>
+  </svg>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
