@@ -197,7 +197,7 @@ p, figure, blockquote, dl, dd { margin: 0; }
   position: absolute; z-index: 2; right: 4%; bottom: 0;
   top: calc(var(--pill-h) + var(--pill-gap));
   height: calc(100% - var(--pill-h) - var(--pill-gap));
-  width: auto; max-width: none; aspect-ratio: 1128 / 1243;
+  width: auto; max-width: none; aspect-ratio: 910 / 1366;
   object-fit: contain; object-position: center bottom;
   -webkit-mask-image: linear-gradient(to bottom, #000 80%, transparent 100%);
   mask-image: linear-gradient(to bottom, #000 80%, transparent 100%);

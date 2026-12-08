@@ -50,7 +50,7 @@
       start = performance.now();
       loader.classList.add('go');
     });
-    const heroImg = document.querySelector('.hero__media img');
+    const heroImg = document.querySelector('.hero__photo');
     const assets = Promise.all([
       document.fonts ? document.fonts.ready : Promise.resolve(),
       heroImg && !heroImg.complete ? new Promise(r => { heroImg.onload = heroImg.onerror = r; }) : Promise.resolve()
